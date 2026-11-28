@@ -24,3 +24,9 @@ Canônico: apex, com www redirecionando (configurar em Vercel > Domains).
 ## Primeira semana
 - Abrir o site no celular e no desktop, testar os botões de e-mail e WhatsApp.
 - Opcional: Vercel Web Analytics (não usa cookies).
+
+## Status 2026-11-28
+- No ar: https://zagolabs.vercel.app (conteúdo idêntico ao commit em main, headers ativos, replica/ e vercel.json dão 404).
+- Domínio zagolabs.dev.br registrado em 2026-11-28 no Registro.br (expira 2028-11-28), status "waiting publication".
+- Pendente: trocar DNS no Registro.br para ns1/ns2.vercel-dns.com e adicionar o domínio em Vercel > Settings > Domains.
+- Pendente: link do LinkedIn no rodapé ainda é genérico.
