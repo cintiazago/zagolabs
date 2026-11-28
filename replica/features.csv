@@ -1,0 +1,14 @@
+feature,area,priority,original,clone,notes
+Header fixo com âncoras,nav,must,yes,no,
+Hero com CTA,hero,must,yes,no,
+Seção Serviços (IA dev + consultoria IA),services,must,no,no,pedido do cliente
+Seção Stack,stack,must,no,no,no lugar da faixa de logos
+Sobre + números,about,should,yes,no,
+Faixa de CTA com WhatsApp,cta,must,yes,no,
+Como trabalhamos (4 cards),process,should,yes,no,
+FAQ accordion,faq,should,yes,no,sem abas para economizar JS
+Contato,contact,must,yes,no,
+Footer,footer,must,yes,no,
+Menu mobile,nav,must,yes,no,
+Login/cadastro,auth,could,yes,skip,não se aplica
+Catálogo/promoções,commerce,could,yes,skip,não se aplica
