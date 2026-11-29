@@ -30,3 +30,7 @@ Canônico: apex, com www redirecionando (configurar em Vercel > Domains).
 - Domínio zagolabs.dev.br registrado em 2026-11-28 no Registro.br (expira 2028-11-28), status "waiting publication".
 - Pendente: trocar DNS no Registro.br para ns1/ns2.vercel-dns.com e adicionar o domínio em Vercel > Settings > Domains.
 - Pendente: link do LinkedIn no rodapé ainda é genérico.
+
+## Status 2026-11-28 22:30
+- No ar: https://www.zagolabs.dev.br (canônico). zagolabs.dev.br e http:// redirecionam com 308.
+- DNS: ns1/ns2.vercel-dns.com. HTTPS: Let's Encrypt, renovação automática pela Vercel.
